@@ -1,0 +1,6 @@
+{
+  "name": "PERFECT SLICE!",
+  "description": "Cut smart, balance perfect! A colorful 3D physics slicing puzzle game with real density-weighted balance math and 55 handcrafted levels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

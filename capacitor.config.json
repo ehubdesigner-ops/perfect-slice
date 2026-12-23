@@ -1,0 +1,14 @@
+{
+  "appId": "com.perfectslice.game",
+  "appName": "PERFECT SLICE!",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#fff3e4",
+    "allowMixedContent": false,
+    "captureInput": true
+  }
+}
